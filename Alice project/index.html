@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- css-link -->
+    <link rel="stylesheet" href="Assets/css/style.css">
+      <!-- Aos -->
+      <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+      <!-- font-awsome -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.css" integrity="sha512-8BU3emz11z9iF75b10oPjjpamM4Mz23yQFQymbtwyPN3mNWHxpgeqyrYnkIUP6A8KyAj5k2p3MiYLtYqew7gIw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- favi -->
+     <link rel="shortcut icon" href="Assets/img/logo-icon.png" type="image/x-icon">
+      <title>Alice</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  </head>
+  <body>
+    <!-- nav-bar -->
+    <nav class="navbar navbar-dark bg-dark fixed-top nav-style">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#home">
+         <img src="Assets/img/logo-icon.png" alt="" srcset="">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">
+                <img src="Assets/img/logo-icon.png" alt="" srcset="">
+              </h5>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">Alice</a>
+                </li>
+                <!-- <li class="nav-item">
+                  <a class="nav-link" href="#">Link</a>
+                </li> -->
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle  nav-hover" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Dropdown
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-dark ">
+                    <li><a class="dropdown-item  nav-hover" href="#home">Home</a></li>
+                    <li><a class="dropdown-item  nav-hover" href="#About">About</a></li>
+                    <li><a class="dropdown-item  nav-hover" href="#Gallery">Gallery</a></li>
+                    <li><a class="dropdown-item  nav-hover" href="#Solution">Solution</a></li>
+                    <li><a class="dropdown-item  nav-hover" href="#Our team">Our Team</a></li>
+                    <li><a class="dropdown-item  nav-hover" href="#our news">Our News</a></li>
+                    <li><a class="dropdown-item  nav-hover" href="#contact">Contact</a></li>
+                    <li>
+                      <hr class="dropdown-divider">
+                    </li>
+                    <!-- <li><a class="dropdown-item" href="#">Something else here</a></li> -->
+                  </ul>
+                </li>
+              </ul>
+              <!-- <form class="d-flex mt-3" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-success" type="submit">Search</button>
+              </form> -->
+            </div>
+          </div>
+        </div>
+      </nav>
+    
+
+    <!-- carousel section -->
+     <section id="home">
+     <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner ">
+          <div class="carousel-item active bg-image-1">
+            <div class="row">
+                <div class="col-sm-auto col-lg-6">
+            <div class="bg-image1-content">
+     
+                <span >
+               <h1>WE CERTIFIED IN SAFETY FIRST</h1>
+               <h2>We Build <a target="_blank">Your Design</a></h2>
+               <button>More Details</button>
+           </span> 
+        </div>
+        </div>
+           </div>
+          </div>
+          <div class="carousel-item  bg-image-2">
+            <div class="row">
+                <div class="col-sm-auto col-lg-6">
+            <div class="bg-image1-content">
+     
+                <span >
+               <h1>WE CERTIFIED IN SAFETY FIRST</h1>
+               <h2>We Build <a target="_blank">Your Future</a></h2>
+               <button>More Details</button>
+           </span> 
+        </div>
+        </div>
+           </div>
+          </div>
+          <div class="carousel-item  bg-image-3">
+            <div class="row">
+                <div class="col-sm-auto col-lg-6">
+            <div class="bg-image1-content">
+     
+                <span >
+               <h1>WE CERTIFIED IN SAFETY FIRST</h1>
+               <h2>We Build <a target="_blank">Your Dream</a></h2>
+               <button>More Details</button>
+           </span> 
+        </div>
+        </div>
+           </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div> 
+    </section>
+
+      <!-- card-section -->
+      <div class="container">
+        <div class="row mt-5" >
+            <div class="col-sm-6 col-lg-4 mb-3 mb-sm-0">
+              <div class="card card-section  card1" data-aos="flip-up">
+                <div class="card-body ">
+                    <span class="fa fa-building "></span>
+                  <h5 class="card-title mt-3">Modern Design</h5>
+                  <p class="card-text  card-p"> High resolution graphics and responsive layout makes theme look gvand crisp on any device and screen size..</p>
+                
+                
+                  <a target="_blank">Learn More</a>
+                </div>
+              </div>
+            </div>
+          
+            <div class="col-sm-6  col-lg-4 mb-3 mb-sm-0">
+                <div class="card  card-section  card2" data-aos="flip-down">
+                  <div class="card-body">
+                      <span class="fa fa-universal-access "></span>
+                    <h5 class="card-title mt-3">Licensed & Insured</h5>
+                    <p class="card-text  card-p"> High resolution graphics and responsive layout makes theme look gvand crisp on any device and screen size..</p>
+                  
+                  
+                    <a target="_blank">Learn More</a>
+                  </div>
+                </div>
+              </div>
+              <div class="co l-sm-6  col-lg-4  mb-sm-0">
+                <div class="card   card-section  card3" data-aos="flip-up">
+                  <div class="card-body">
+                      <span class="fa fa-cubes"></span>
+                    <h5 class="card-title mt-3">Project Management</h5>
+                    <p class="card-text  card-p"> High resolution graphics and responsive layout makes theme look gvand crisp on any device and screen size..</p>
+                  
+                  
+                    <a target="_blank">Learn More</a>
+                  </div>
+                </div>
+              </div>
+        </div>
+        </div>
+
+        <!-- About-section -->
+         <section id="About">
+         <div class="container-fluid About-bg mt-5">
+            <div class="row">
+                <div class="col-lg-6 ">
+                    <div class="About-content " data-aos="fade-right">
+                        <h2>Integrated & <a target="_blank">Focus Our Projects</a> </h2>
+                        <span class="devider-heading-left"></span>
+                        <p>To successfully integrate and focus our projects, we need to align all efforts with our core objectives, ensuring that every project contributes directly to the organization's overarching goals. This begins by identifying and prioritizing key initiatives while eliminating redundancies across projects. By mapping dependencies and streamlining processes, we can consolidate similar efforts, share resources, and standardize workflows for greater efficiency. Cross-functional collaboration and the use of shared platforms will further enhance communication and teamwork. Regular reviews will help monitor progress and allow for necessary adjustments to keep all projects aligned. Ultimately, an integrated approach, supported by clear roles and a unified reporting structure, ensures that resources are used efficiently, productivity is maximized, and all projects remain focused on delivering value.
+                        </p>
+                        </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="About-img">
+                        <img src="Assets/img/bg-about-16.png" alt="" srcset="" >
+                      </div>
+                    
+                    
+                </div>
+
+            </div>
+
+
+
+         </div>
+        </section>
+
+         <!-- Gallery-haeding -->
+         
+          <div class="container">
+           <div class="row">
+            <div class="col-lg-12 mt-5">
+              <h3 class="project-heading">  Our   <a target="_blank" >Projects</a>
+                <span class="devider-heading-center">
+               
+                </span>
+            </div>
+           </div>
+           <div class="row">
+  
+            <div class="col-lg-12"  data-aos="fade-right">
+              <div class="text-center">
+              <ul class="project-details  list-inline">
+                <li class="list-inline-item heading-style1"> All</li>
+                <li class="list-inline-item heading-style2 "> TRENDING</li>
+                <li class="list-inline-item  heading-style3"> WEB DESIGN</li>
+                <li class="list-inline-item  heading-style4"> PSD TO HTML</li>
+                <li  class="list-inline-item  heading-style5"> ART WORK</li>
+                
+              </ul>
+            </div>
+          </div>
+          </div>
+
+          </div>
+         <!--Gallery-project  -->
+         <section id="Gallery">
+         <div class="container " >
+          <div class="row   mt-3 ">
+           <div class="col-lg-4"  data-aos="zoom-out-right">
+             <img src="Assets/img/img19.jpg" class="img-thumbnail project-img " alt="...">
+              </div>
+              <div class="col-lg-4"  data-aos="zoom-out-right">
+               <img src="Assets/img/img20.jpg"  class="img-thumbnail  project-img" alt="">
+              </div>
+              <div class="col-lg-4"  data-aos="zoom-out-right">
+               <img src="Assets/img/img21.jpg"  class="img-thumbnail project-img"  alt="" >
+              </div>
+          </div>
+           <div class="row mt-3">
+             <div class="col-lg-4"  data-aos="zoom-out-right">
+               <img src="Assets/img/img22.jpg"  class="img-thumbnail project-img" alt="">
+             </div>
+             <div class="col-lg-4"  data-aos="zoom-out-right">
+               <img src="Assets/img/img23.jpg"  class="img-thumbnail project-img" alt="" >
+             </div>
+             <div class="col-lg-4"  data-aos="zoom-out-right">
+               <img src="Assets/img/img24.jpg"  class="img-thumbnail project-img" alt="" >
+             </div>
+           </div>
+           <div class="row   mt-3 ">
+             <div class="col-lg-4"  data-aos="zoom-out-right">
+               <img src="Assets/img/img19.jpg" class="img-thumbnail  project-img" alt="..." >
+                </div>
+                <div class="col-lg-4"  data-aos="zoom-out-right">
+                 <img src="Assets/img/img20.jpg"  class="img-thumbnail project-img" alt="" >
+                </div>
+                <div class="col-lg-4"  data-aos="zoom-out-right">
+                 <img src="Assets/img/img21.jpg"  class="img-thumbnail project-img"  alt="">
+                </div>
+            </div>
+           </div>
+          </section>
+           <!-- Solution-section -->
+            <section id="Solution">
+           <div class="container-fluid  Solution-bg">
+            <div class="row">
+              <div class="col-lg-7 fs-6 " data-aos="fade-right">
+                <h2>Request <a target="_blank">Qoute</a> </h2>
+                <span class="devider-heading-left"></span>
+                <p1>Success in any venture is not about doing many things at once, but about doing the right things with purpose and coordination. By integrating and focusing our efforts, we transform fragmented actions into a cohesive, powerful force that drives meaningful progress. When projects are aligned with clear objectives and resources are pooled effectively, we eliminate inefficiencies and create synergy. The result is a streamlined path to success, where every effort counts, and every action moves us closer to our goals. This focus enables us to maximize impact and achieve results that truly matter.
+                 
+                </p1>
+             
+              </div>
+    
+             <div class="col-lg-4  col-sm-12 form-style">
+              <h2> <a target="_blank"> Ask your Question</a> </h2>
+              <form>
+                
+                <div class=" form-group ">
+                 <input type="text" placeholder="Name">
+                </div>
+                <div class="col-sm-12  form-group">
+                 <input type="text" placeholder="Email">
+                </div>
+                <div class="col-sm-12  form-group">
+                 <input type="text" placeholder="Pho">
+                </div>
+                <div class="col-sm-12 form-group">
+                 <select name="form-control" id="selectarea">
+                   <optgroup label="select service">
+                     <option value="Resedential">Resedential</option>
+                     <option value="Commercial"> Commercial</option>
+                     <option value="Industry">Industry</option>
+                     <option value="Green Home">Green Home</option>
+                     <option value="Others">Others</option>
+                   </optgroup>
+                 </select>
+                </div>
+                <div class="col-sm-12 form-group">
+                 <input type="text" placeholder="Messages">
+                </div>
+           <div class="col-sm-12 ">
+             <button class="btn-content">Submit Now</button>
+           </div>
+               </form>
+             </div>
+             </div>
+            </div>
+          </section>
+           <!-- Our Team -->
+            <section  id="Our team">
+           <div class="container">
+  
+            <div class="row  our-team ">
+              <div class="col-md-12"  data-aos="fade-right" >
+              <h3 class="project-heading mt-5">Meet <a target="_blank" > Our Team</a>
+             <span class="devider-heading-center">
+            
+             </span>
+            </div>
+              </h3>
+              <div class="row team-bg">
+                <div class="col-lg-4 col-sm-12 team1" data-aos="flip-left">
+                  <div class="team-img">
+                    <img src="Assets/img/img13.jpg" alt="" srcset="">
+                    <div class="team-img-content">
+                      <h3><a target="_blank">John white</a> </h3>
+                      <span class="devider-heading"></span>
+                      <h4><a target="_blank">Marketting Manager</a> </h4>
+                      <h6><a target="_blank" > Read More</a>  </h6>
+                    </div>
+                  </div>
+          
+                </div>
+                <div class="col-lg-4 col-sm-12 team2" data-aos="flip-left">
+                  <div class="team-img">
+                    <img src="Assets/img/img14.jpg" alt="" srcset="">
+                    <div class="team-img-content">
+                      <h3><a target="_blank"> Rachel Keating</a> </h3>
+                      <span class="devider-heading"></span>
+                      <h4><a target="_blank">Managing Director</a> </h4>
+                      <h6><a target="_blank" > Read More</a>  </h6>
+                    </div>
+                  </div>
+          
+                </div>
+                <div class="col-lg-4 col-sm-12 team3" data-aos="flip-left">
+                  <div class="team-img">
+                    <img src="Assets/img/img15.jpg" alt="" srcset="">
+                    <div class="team-img-content">
+                      <h3><a target="_blank">Alice</a> </h3>
+                      <span class="devider-heading"></span>
+                      <h4> <a target="_blank">Project Cordination</a> </h4>
+                      <h6><a target="_blank" > Read More</a>  </h6>
+                    </div>
+                  </div>
+          
+                </div>
+              </div>
+             
+            </div>
+          </div>
+        </section>
+
+          <!-- our-news -->
+          <section id="our news">
+            <div class="container ">
+             <div class="row">
+               <div class="col-md-12"  data-aos="fade-right">
+                 <h3 class="project-heading mt-5">Our <a target="_blank"> News</a> 
+                <span class="devider-heading-center">
+               
+                </span>
+               </div>
+                 </h3>
+             </div>
+
+             <div class="row mt-3" >
+              <div class="col news-bg1 news-pos">
+                <div class="num">
+                  <h2 class="num1">01</h2>
+                </div>
+                <div class="col-lg-8 news-content"  data-aos="fade-right">
+                  <h3>Post by Admin |
+                    <span>17/09/2024</span>
+                  </h3>
+                  <h4 class="h4-a"> <a  target="_blank" >New post Heading</a> </h4>
+                  <span class="devider-heading-left"></span>
+                  <p>Achieving success requires more than just hard work—it demands focused integration of efforts. By aligning our actions with clear objectives and consolidating resources, we create a unified approach that maximizes impact. Instead of spreading ourselves thin across multiple directions, we concentrate on what truly matters, ensuring that every step we take moves us closer to our goals.</p>
+                  <p> <a target="_blank" > Read More > </a></p>
+                </div>
+              </div>
+             </div>
+
+             <div class="row mt-5" >
+              <div class="col news-bg2 news-pos">
+                <div class="num">
+                  <h2 class="num1">02</h2>
+                </div>
+                <div class="col-lg-8 news-content" data-aos="fade-right">
+                  <h3>Post by Admin |
+                    <span>17/09/2024</span>
+                  </h3>
+                  <h4 class="h4-a"><a target="_blank" > New post Heading</a></h4>
+                  <span class="devider-heading-left"></span>
+                  <p>Achieving success requires more than just hard work—it demands focused integration of efforts. By aligning our actions with clear objectives and consolidating resources, we create a unified approach that maximizes impact. Instead of spreading ourselves thin across multiple directions, we concentrate on what truly matters, ensuring that every step we take moves us closer to our goals.</p>
+                  <p> <a target="_blank" > Read More > </a></p>
+                </div>
+              </div>
+             </div>
+            
+             <div class="row mt-5">
+              <div class="col news-bg3 news-pos">
+                <div class="num">
+                  <h2 class="num1">03</h2>
+                </div>
+                <div class="col-lg-8 news-content " data-aos="fade-right">
+                  <h3>Post by Admin |
+                    <span>17/09/2024</span>
+                  </h3>
+                  <h4 class="h4-a">  <a target="_blank"> New post Heading</a></h4>
+                  <span class="devider-heading-left"></span>
+                  <p>Achieving success requires more than just hard work—it demands focused integration of efforts. By aligning our actions with clear objectives and consolidating resources, we create a unified approach that maximizes impact. Instead of spreading ourselves thin across multiple directions, we concentrate on what truly matters, ensuring that every step we take moves us closer to our goals.</p>
+                  <p> <a target="_blank" > Read More > </a></p>
+                </div>
+              </div>
+             </div>
+            
+
+             
+           
+            </div>
+           </section>
+
+   <!-- contact-footer -->
+   <section id="contact">
+    <div class="container-fluid  mt-5 footer-bg  footer ">
+
+   <div class="container ">
+<div class="row">
+ <div class="col-lg-12  "  data-aos="fade-right">
+   <h2 class="footer-heading ">  <a target="_blank">Get In Touch</a> </h2>
+   <p class="footer-para mt-3">Feel free to reach out if you'd like to discuss further or need more information. I'm here to help!
+
+    How would you prefer to get in touch? You can ask here, or I can provide an email or contact form template if you'd like something more formal.</p>
+   <address class="inline-block   footer-a">
+     <span>
+      <i class="fa-thin fa-mobile">
+
+      </i>
+     <a target="_blank" >  +6233 444 555 666</a>
+       
+     </span>
+     <span>
+      <i class="fa-light fa-envelope">
+
+      </i>
+       <a href="mailto:manoc000143@gmail.com"  class="list-inline-item">companyname@gmail.com</a>
+     </span>
+     <span>
+      <i class="fa-regular fa-map"></i>
+      <a target="_blank">  Chennai  NW1 6XE</a>
+     </span>
+
+   </address>
+ </div>
+ <div data-aos="fade-up"
+ data-aos-anchor-placement="bottom-bottom">
+
+ <div class="col-md-12  footer-form">
+   <div class="footer-box  p-60 " style="height: 500px;">
+     <h3 > <a target="_blank" >Leave Message</a></h3>
+<p class="col-lg-6 p2 "> Hope this message finds you well. I would like to get in touch to discuss  further and explore how we can move forward. Please let me know a convenient time to connect, or feel free to respond at your earliest convenience.</p>
+<form action="#" class="row col-md-6 " id="form-contact">
+  <input id="name-contact"  name="name" placeholder="Your Name" type="text"  class="name-contact">
+  <input id="email-contact" name="email" placeholder="Your-Email" type="email" class="name-contact"> 
+  <textarea cols="50" id="message-contact" name="message" placeholder="Your Enquiry" ></textarea>
+  <div class="success" id="mail_success">Thank You. Your message has been sent.</div>
+  <div class="error" id="mail_failed"> Error, Email not has been sent</div>
+  <div class="btn mt-3" id="send-contact" type="submit">Send Now</div>
+</form> 
+
+</div>
+
+ </div>
+</div>
+</div>
+
+         </div>
+    </div>
+   </section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
